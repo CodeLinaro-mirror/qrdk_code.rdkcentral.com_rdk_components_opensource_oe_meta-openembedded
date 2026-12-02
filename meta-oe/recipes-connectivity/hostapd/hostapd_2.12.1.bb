@@ -12,9 +12,10 @@ SRC_URI = " \
     file://init \
     file://hostapd.service \
 "
+SRC_URI[sha256sum] = "994bfae6b4277401eb34a605c8183505408ee85eda4d9648366a4300aa04931c"
 
-
-SRC_URI[sha256sum] = "f43502561c28ba47ab77e18e1a973d07361c68cc8b14178e619bd5796b70eabd"
+UPSTREAM_CHECK_URI = "https://w1.fi/releases/"
+UPSTREAM_CHECK_REGEX = "hostapd-(?P<pver>\d+(\.\d+)+)\.tar\.gz"
 
 inherit update-rc.d systemd pkgconfig features_check
 
